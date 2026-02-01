@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EntraExample.Api/EntraExample.Api.csproj" />
+  <Project Path="EntraExample.Client/EntraExample.Client.csproj" />
+
+</Solution>

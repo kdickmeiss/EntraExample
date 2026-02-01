@@ -1,0 +1,15 @@
+{
+  "version": "1",
+  "name": "EntraExample",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ],
+  "size": 0.0010862350463867188,
+  "filesCount": 3,
+  "presets": {
+    "requestType": "http",
+    "requestUrl": ""
+  }
+}
